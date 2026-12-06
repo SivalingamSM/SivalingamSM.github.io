@@ -57,11 +57,11 @@
     </div>
 
     <div class="research-update-title">
-      <a href="https://doi.org/10.1007/s40435-026-02333-5" target="_blank" rel="noopener noreferrer">Reachability analysis of fractional-order dynamical systems with various types of delays in the control</a>
+      <a href="https://doi.org/10.1142/S0218348X26020056" target="_blank" rel="noopener noreferrer">THEORY, APPLICATIONS, AND NUMERICS OF FRACTIONAL-ORDER DYNAMICAL SYSTEMS: AN OVERVIEW OF THE SPECIAL ISSUE</a>
     </div>
 
     <div class="research-update-journal">
-      International Journal of Dynamics and Control
+      Fractals
     </div>
 
     <div class="research-update-citations">
