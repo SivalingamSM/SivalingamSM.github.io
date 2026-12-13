@@ -6,7 +6,7 @@
   </div>
 
   <div class="metric-card">
-    <div class="metric-number">596</div>
+    <div class="metric-number">600</div>
     <div class="metric-label">Citations</div>
   </div>
 
@@ -292,7 +292,7 @@
 
     <div class="publication-actions">
       <a class="publication-button" href="https://doi.org/10.1007/s00366-023-01830-x" target="_blank" rel="noopener noreferrer">DOI</a>
-      <span class="citation-button citation-disabled">Cited by 75</span>
+      <span class="citation-button citation-disabled">Cited by 76</span>
     </div>
   </div>
 </div>
@@ -330,7 +330,7 @@
 
     <div class="publication-actions">
       <a class="publication-button" href="https://doi.org/10.1016/j.camwa.2024.04.005" target="_blank" rel="noopener noreferrer">DOI</a>
-      <span class="citation-button citation-disabled">Cited by 47</span>
+      <span class="citation-button citation-disabled">Cited by 48</span>
     </div>
   </div>
 </div>
@@ -349,7 +349,7 @@
 
     <div class="publication-actions">
       <a class="publication-button" href="https://doi.org/10.1016/j.matcom.2024.01.017" target="_blank" rel="noopener noreferrer">DOI</a>
-      <span class="citation-button citation-disabled">Cited by 38</span>
+      <span class="citation-button citation-disabled">Cited by 39</span>
     </div>
   </div>
 </div>
@@ -598,7 +598,7 @@
 
     <div class="publication-actions">
       <a class="publication-button" href="https://doi.org/10.1016/j.matcom.2023.06.016" target="_blank" rel="noopener noreferrer">DOI</a>
-      <span class="citation-button citation-disabled">Cited by 50</span>
+      <span class="citation-button citation-disabled">Cited by 51</span>
     </div>
   </div>
 </div>
